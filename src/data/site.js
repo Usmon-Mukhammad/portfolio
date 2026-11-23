@@ -216,7 +216,7 @@ export const education = [
     institution: 'PDP University',
     institutionUrl: 'https://pdpu.uz/',
     place: 'Tashkent, Uzbekistan',
-    period: 'Oct 2023 — May 2027',
+    period: 'Oct 2023 — Jul 2027',
     grade: '4.8 / 5.0',
   },
 ]
